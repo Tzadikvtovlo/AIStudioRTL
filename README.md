@@ -2,15 +2,29 @@
 
 # AIStudioRTL
 
-סקריפט [Tampermonkey](https://www.tampermonkey.net/) המתאים את הממשק של **Google AI Studio** (`aistudio.google.com`) לכתיבה ולקריאה נוחה בעברית (**RTL**).
+תוסף משתמש (**Tampermonkey / Violentmonkey**) המתאים את הממשק של **[Google AI Studio](https://aistudio.google.com/)** לעבודה מלאה ונוחה בעברית (**RTL**), כולל תרגום הממשק, שמירה על כיווניות קוד (LTR) וגרסה משופרת עם עיצוב וואטסאפ וציר זמן לניווט מהיר.
 
-## מה הסקריפט עושה?
-- מפעיל יישור לימין וכיווניות `direction: rtl` על תיבות השיחה, תיבות הקלט והתפריטים ב-Google AI Studio.
-- **שומר על בלוקי קוד משמאל לימין (LTR):** אזורי קוד (`pre`, `code`, `.monaco-editor`, `.code-block`) נשארים בכיוון `ltr` כדי שקוד ופקודות יוצגו בצורה תקינה.
-- כולל תמיכה בהתאמת רכיבי הממשק לעברית.
+## התקנה מהירה
 
-## התקנה
-1. התקינו את **Tampermonkey** בדפדפן.
-2. [לחצו כאן להתקנה ישירה של הסקריפט](https://raw.githubusercontent.com/Tzadikvtovlo/AIStudioRTL/main/Tampermonkey.user.js).
+1. ודאו שמותקן בדפדפן תוסף ניהול סקריפטים ([Tampermonkey](https://www.tampermonkey.net/) או [Violentmonkey](https://violentmonkey.github.io/)).
+2. בחרו את הגרסה המתאימה לכם להתקנה ישירה:
+
+- 👉 **[התקנת הגרסה המלאה (RTL + תרגום מלא לעברית)](https://github.com/Tzadikvtovlo/AIStudioRTL/raw/refs/heads/main/Tampermonkey.user.js)**
+- 👉 **[התקנת הגרסה המשופרת ומוטבת הביצועים (AIStudioRTL.user.js v1.2)](https://github.com/Tzadikvtovlo/AIStudioRTL/raw/refs/heads/main/AIStudioRTL.user.js)** — כוללת בנוסף עיצוב שיחה בסגנון וואטסאפ, תיקון מיקום חלון קופץ שמסתיר את כפתור ההיסטוריה, וציר זמן (Timeline) לניווט מהיר בשיחה.
+
+## יכולות עיקריות
+
+- **יישור לימין (RTL) מלא:** התאמת תיבות השיחה, אזור הקלט, התפריטים והסרגל הצידי לכתיבה ולקריאה טבעית בעברית (כולל תמיכה ברכיבי Shadow DOM).
+- **שמירה על קוד משמאל לימין (LTR):** אזורי קוד (`pre`, `code`, `.monaco-editor`, `.code-block`) נשמרים תמיד בכיווניות `ltr` כדי לשמור על קריאות הקוד.
+- **תרגום ממשק לעברית:** מילון תרגום מובנה המתעדכן דינמית מול רכיבי הממשק וכותרות הטקסט.
+- **תוספות ב-`AIStudioRTL.user.js`:** עיצוב בועות שיחה בהשראת וואטסאפ, תיקון חפיפת חלוניות מעל ההיסטוריה, וציר זמן (Timeline) צף לקפיצה מיידית לכל הודעת משתמש או תשובת מודל.
+
+## קרדיטים
+
+- יוצר / מחבר מקורי המצוין בקוד: **`elch`** (`@author elch`).
+
+## רישיון
+
+הסקריפט מופץ תחת רישיון **שימוש אישי פרטי בלבד** (זמני וניתן לביטול) – כל הזכויות שמורות ל-**Tzadikvtovlo**, ללא הרשאה להעתיק, לשנות או להפיץ מחדש. לפרטים המלאים ראו את קובץ [LICENSE](LICENSE).
 
 </div>
